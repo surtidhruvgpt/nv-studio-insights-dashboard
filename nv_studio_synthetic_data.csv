@@ -1,0 +1,301 @@
+session_id,activity_type,age_group,difficulty,session_duration_min,help_requests,completed,engagement_score
+S001,Coding,8-10,Beginner,45,2,Yes,4
+S002,Drone,11-13,Intermediate,65,1,Yes,5
+S003,AI Art,14-16,Advanced,95,3,Yes,4
+S004,Media,8-10,Beginner,35,1,Yes,3
+S005,AI Field Work,11-13,Intermediate,75,2,Yes,5
+S006,Coding,14-16,Advanced,110,4,Yes,5
+S007,Drone,8-10,Beginner,40,3,No,2
+S008,AI Art,11-13,Intermediate,70,1,Yes,5
+S009,Media,14-16,Intermediate,80,1,Yes,4
+S010,AI Field Work,8-10,Beginner,30,2,Yes,3
+S011,Coding,11-13,Advanced,90,5,No,3
+S012,Drone,14-16,Intermediate,85,2,Yes,5
+S013,AI Art,8-10,Beginner,38,1,Yes,4
+S014,Media,11-13,Intermediate,68,1,Yes,5
+S015,AI Field Work,14-16,Advanced,105,3,Yes,4
+S016,Coding,8-10,Intermediate,55,2,Yes,5
+S017,Drone,11-13,Beginner,48,1,Yes,4
+S018,AI Art,14-16,Advanced,100,4,Yes,4
+S019,Media,8-10,Beginner,32,2,No,3
+S020,AI Field Work,11-13,Intermediate,72,1,Yes,5
+S021,Coding,14-16,Advanced,115,5,Yes,5
+S022,Drone,8-10,Intermediate,58,3,Yes,4
+S023,AI Art,11-13,Intermediate,70,1,Yes,5
+S024,Media,14-16,Intermediate,75,2,Yes,4
+S025,AI Field Work,8-10,Beginner,28,1,Yes,3
+S026,Coding,11-13,Intermediate,78,2,Yes,5
+S027,Drone,14-16,Advanced,98,3,Yes,4
+S028,AI Art,8-10,Beginner,42,2,Yes,4
+S029,Media,11-13,Beginner,50,1,Yes,4
+S030,AI Field Work,14-16,Intermediate,88,1,Yes,5
+S031,Coding,8-10,Beginner,40,3,No,2
+S032,Drone,11-13,Intermediate,68,1,Yes,5
+S033,AI Art,14-16,Advanced,108,4,Yes,4
+S034,Media,8-10,Intermediate,52,2,Yes,4
+S035,AI Field Work,11-13,Advanced,92,4,No,3
+S036,Coding,14-16,Intermediate,82,2,Yes,5
+S037,Drone,8-10,Beginner,35,2,Yes,3
+S038,AI Art,11-13,Intermediate,72,1,Yes,5
+S039,Media,14-16,Advanced,95,3,Yes,4
+S040,AI Field Work,8-10,Beginner,30,1,Yes,3
+S041,Coding,11-13,Beginner,52,2,Yes,4
+S042,Drone,14-16,Intermediate,80,2,Yes,5
+S043,AI Art,8-10,Beginner,38,1,Yes,4
+S044,Media,11-13,Intermediate,65,1,Yes,5
+S045,AI Field Work,14-16,Advanced,102,4,Yes,4
+S046,Coding,8-10,Intermediate,60,2,Yes,5
+S047,Drone,11-13,Advanced,85,3,Yes,4
+S048,AI Art,14-16,Intermediate,78,1,Yes,5
+S049,Media,8-10,Beginner,30,2,No,2
+S050,AI Field Work,11-13,Intermediate,70,1,Yes,5
+S051,Coding,14-16,Advanced,112,5,Yes,5
+S052,Drone,8-10,Beginner,42,3,Yes,3
+S053,AI Art,11-13,Intermediate,68,1,Yes,5
+S054,Media,14-16,Intermediate,82,2,Yes,4
+S055,AI Field Work,8-10,Intermediate,55,2,Yes,4
+S056,Coding,11-13,Intermediate,75,2,Yes,5
+S057,Drone,14-16,Advanced,100,4,Yes,4
+S058,AI Art,8-10,Beginner,40,1,Yes,4
+S059,Media,11-13,Beginner,48,1,Yes,4
+S060,AI Field Work,14-16,Intermediate,85,2,Yes,5
+S061,Coding,8-10,Beginner,38,2,Yes,3
+S062,Drone,11-13,Intermediate,72,1,Yes,5
+S063,AI Art,14-16,Advanced,105,4,Yes,4
+S064,Media,8-10,Beginner,33,1,Yes,3
+S065,AI Field Work,11-13,Beginner,55,2,Yes,4
+S066,Coding,14-16,Intermediate,88,2,Yes,5
+S067,Drone,8-10,Intermediate,58,3,Yes,4
+S068,AI Art,11-13,Advanced,90,4,No,3
+S069,Media,14-16,Intermediate,78,1,Yes,5
+S070,AI Field Work,8-10,Beginner,32,2,Yes,3
+S071,Coding,11-13,Intermediate,80,1,Yes,5
+S072,Drone,14-16,Intermediate,82,2,Yes,5
+S073,AI Art,8-10,Beginner,40,2,Yes,4
+S074,Media,11-13,Intermediate,70,1,Yes,5
+S075,AI Field Work,14-16,Advanced,110,3,Yes,4
+S076,Coding,8-10,Beginner,42,3,No,2
+S077,Drone,11-13,Intermediate,65,1,Yes,5
+S078,AI Art,14-16,Advanced,98,4,Yes,4
+S079,Media,8-10,Intermediate,50,2,Yes,4
+S080,AI Field Work,11-13,Intermediate,75,1,Yes,5
+S081,Coding,14-16,Advanced,115,5,Yes,5
+S082,Drone,8-10,Beginner,38,2,Yes,3
+S083,AI Art,11-13,Intermediate,72,1,Yes,5
+S084,Media,14-16,Intermediate,80,2,Yes,4
+S085,AI Field Work,8-10,Beginner,28,1,Yes,3
+S086,Coding,11-13,Advanced,95,4,Yes,4
+S087,Drone,14-16,Intermediate,85,2,Yes,5
+S088,AI Art,8-10,Beginner,36,1,Yes,4
+S089,Media,11-13,Beginner,45,1,Yes,4
+S090,AI Field Work,14-16,Intermediate,90,1,Yes,5
+S091,Coding,8-10,Intermediate,62,2,Yes,5
+S092,Drone,11-13,Beginner,50,2,Yes,4
+S093,AI Art,14-16,Advanced,102,3,Yes,4
+S094,Media,8-10,Beginner,30,2,No,2
+S095,AI Field Work,11-13,Intermediate,68,1,Yes,5
+S096,Coding,14-16,Intermediate,82,2,Yes,5
+S097,Drone,8-10,Intermediate,56,3,Yes,4
+S098,AI Art,11-13,Intermediate,70,1,Yes,5
+S099,Media,14-16,Advanced,92,3,Yes,4
+S100,AI Field Work,8-10,Beginner,32,1,Yes,3
+S101,Coding,11-13,Intermediate,78,2,Yes,5
+S102,Drone,14-16,Advanced,105,4,Yes,4
+S103,AI Art,8-10,Beginner,38,2,Yes,4
+S104,Media,11-13,Intermediate,65,1,Yes,5
+S105,AI Field Work,14-16,Intermediate,88,2,Yes,5
+S106,Coding,8-10,Beginner,40,3,No,3
+S107,Drone,11-13,Intermediate,70,1,Yes,5
+S108,AI Art,14-16,Advanced,108,5,Yes,4
+S109,Media,8-10,Intermediate,52,2,Yes,4
+S110,AI Field Work,11-13,Beginner,58,2,Yes,4
+S111,Coding,14-16,Advanced,110,4,Yes,5
+S112,Drone,8-10,Beginner,35,2,Yes,3
+S113,AI Art,11-13,Intermediate,72,1,Yes,5
+S114,Media,14-16,Intermediate,85,2,Yes,4
+S115,AI Field Work,8-10,Beginner,30,1,Yes,3
+S116,Coding,11-13,Beginner,48,2,Yes,4
+S117,Drone,14-16,Intermediate,80,2,Yes,5
+S118,AI Art,8-10,Beginner,42,1,Yes,4
+S119,Media,11-13,Intermediate,68,1,Yes,5
+S120,AI Field Work,14-16,Advanced,100,3,Yes,4
+S121,Coding,8-10,Intermediate,58,2,Yes,5
+S122,Drone,11-13,Advanced,88,3,Yes,4
+S123,AI Art,14-16,Intermediate,78,1,Yes,5
+S124,Media,8-10,Beginner,32,2,Yes,3
+S125,AI Field Work,11-13,Intermediate,72,1,Yes,5
+S126,Coding,14-16,Advanced,118,5,Yes,5
+S127,Drone,8-10,Beginner,40,3,No,2
+S128,AI Art,11-13,Intermediate,70,1,Yes,5
+S129,Media,14-16,Intermediate,82,2,Yes,4
+S130,AI Field Work,8-10,Intermediate,54,2,Yes,4
+S131,Coding,11-13,Intermediate,75,2,Yes,5
+S132,Drone,14-16,Advanced,95,4,Yes,4
+S133,AI Art,8-10,Beginner,38,1,Yes,4
+S134,Media,11-13,Beginner,50,1,Yes,4
+S135,AI Field Work,14-16,Intermediate,86,2,Yes,5
+S136,Coding,8-10,Beginner,42,2,Yes,3
+S137,Drone,11-13,Intermediate,68,1,Yes,5
+S138,AI Art,14-16,Advanced,110,4,Yes,4
+S139,Media,8-10,Beginner,30,1,Yes,3
+S140,AI Field Work,11-13,Advanced,90,4,No,3
+S141,Coding,14-16,Intermediate,85,2,Yes,5
+S142,Drone,8-10,Intermediate,60,3,Yes,4
+S143,AI Art,11-13,Intermediate,72,1,Yes,5
+S144,Media,14-16,Intermediate,80,1,Yes,4
+S145,AI Field Work,8-10,Beginner,28,2,Yes,3
+S146,Coding,11-13,Intermediate,80,2,Yes,5
+S147,Drone,14-16,Intermediate,82,2,Yes,5
+S148,AI Art,8-10,Beginner,40,2,Yes,4
+S149,Media,11-13,Intermediate,65,1,Yes,5
+S150,AI Field Work,14-16,Advanced,105,3,Yes,4
+S151,Coding,8-10,Beginner,38,3,No,2
+S152,Drone,11-13,Intermediate,70,1,Yes,5
+S153,AI Art,14-16,Advanced,100,4,Yes,4
+S154,Media,8-10,Intermediate,50,2,Yes,4
+S155,AI Field Work,11-13,Intermediate,75,1,Yes,5
+S156,Coding,14-16,Advanced,112,5,Yes,5
+S157,Drone,8-10,Beginner,36,2,Yes,3
+S158,AI Art,11-13,Intermediate,68,1,Yes,5
+S159,Media,14-16,Intermediate,78,2,Yes,4
+S160,AI Field Work,8-10,Beginner,30,1,Yes,3
+S161,Coding,11-13,Beginner,52,2,Yes,4
+S162,Drone,14-16,Intermediate,88,2,Yes,5
+S163,AI Art,8-10,Beginner,38,1,Yes,4
+S164,Media,11-13,Intermediate,70,1,Yes,5
+S165,AI Field Work,14-16,Advanced,98,4,Yes,4
+S166,Coding,8-10,Intermediate,58,2,Yes,5
+S167,Drone,11-13,Advanced,85,3,Yes,4
+S168,AI Art,14-16,Intermediate,80,1,Yes,5
+S169,Media,8-10,Beginner,32,2,No,2
+S170,AI Field Work,11-13,Intermediate,72,1,Yes,5
+S171,Coding,14-16,Advanced,115,5,Yes,5
+S172,Drone,8-10,Beginner,40,3,Yes,3
+S173,AI Art,11-13,Intermediate,70,1,Yes,5
+S174,Media,14-16,Intermediate,85,2,Yes,4
+S175,AI Field Work,8-10,Beginner,28,1,Yes,3
+S176,Coding,11-13,Intermediate,78,2,Yes,5
+S177,Drone,14-16,Advanced,102,4,Yes,4
+S178,AI Art,8-10,Beginner,42,2,Yes,4
+S179,Media,11-13,Beginner,48,1,Yes,4
+S180,AI Field Work,14-16,Intermediate,90,2,Yes,5
+S181,Coding,8-10,Beginner,40,2,Yes,3
+S182,Drone,11-13,Intermediate,65,1,Yes,5
+S183,AI Art,14-16,Advanced,108,4,Yes,4
+S184,Media,8-10,Intermediate,52,2,Yes,4
+S185,AI Field Work,11-13,Beginner,55,2,Yes,4
+S186,Coding,14-16,Intermediate,82,2,Yes,5
+S187,Drone,8-10,Intermediate,56,3,Yes,4
+S188,AI Art,11-13,Advanced,92,4,No,3
+S189,Media,14-16,Intermediate,78,1,Yes,5
+S190,AI Field Work,8-10,Beginner,30,2,Yes,3
+S191,Coding,11-13,Intermediate,75,1,Yes,5
+S192,Drone,14-16,Intermediate,85,2,Yes,5
+S193,AI Art,8-10,Beginner,38,1,Yes,4
+S194,Media,11-13,Intermediate,68,1,Yes,5
+S195,AI Field Work,14-16,Advanced,110,3,Yes,4
+S196,Coding,8-10,Beginner,42,3,No,3
+S197,Drone,11-13,Intermediate,72,1,Yes,5
+S198,AI Art,14-16,Advanced,95,4,Yes,4
+S199,Media,8-10,Beginner,30,2,Yes,3
+S200,AI Field Work,11-13,Intermediate,70,1,Yes,5
+S201,Coding,14-16,Advanced,118,5,Yes,5
+S202,Drone,8-10,Beginner,38,2,Yes,3
+S203,AI Art,11-13,Intermediate,72,1,Yes,5
+S204,Media,14-16,Intermediate,80,2,Yes,4
+S205,AI Field Work,8-10,Intermediate,55,2,Yes,4
+S206,Coding,11-13,Advanced,88,4,Yes,4
+S207,Drone,14-16,Intermediate,82,2,Yes,5
+S208,AI Art,8-10,Beginner,40,1,Yes,4
+S209,Media,11-13,Beginner,50,1,Yes,4
+S210,AI Field Work,14-16,Intermediate,88,1,Yes,5
+S211,Coding,8-10,Intermediate,60,2,Yes,5
+S212,Drone,11-13,Beginner,48,2,Yes,4
+S213,AI Art,14-16,Advanced,105,3,Yes,4
+S214,Media,8-10,Beginner,32,2,No,2
+S215,AI Field Work,11-13,Intermediate,68,1,Yes,5
+S216,Coding,14-16,Intermediate,85,2,Yes,5
+S217,Drone,8-10,Intermediate,58,3,Yes,4
+S218,AI Art,11-13,Intermediate,70,1,Yes,5
+S219,Media,14-16,Advanced,90,3,Yes,4
+S220,AI Field Work,8-10,Beginner,30,1,Yes,3
+S221,Coding,11-13,Intermediate,80,2,Yes,5
+S222,Drone,14-16,Advanced,100,4,Yes,4
+S223,AI Art,8-10,Beginner,38,2,Yes,4
+S224,Media,11-13,Intermediate,65,1,Yes,5
+S225,AI Field Work,14-16,Intermediate,86,2,Yes,5
+S226,Coding,8-10,Beginner,40,3,No,2
+S227,Drone,11-13,Intermediate,70,1,Yes,5
+S228,AI Art,14-16,Advanced,112,5,Yes,4
+S229,Media,8-10,Intermediate,52,2,Yes,4
+S230,AI Field Work,11-13,Beginner,58,2,Yes,4
+S231,Coding,14-16,Advanced,115,4,Yes,5
+S232,Drone,8-10,Beginner,36,2,Yes,3
+S233,AI Art,11-13,Intermediate,72,1,Yes,5
+S234,Media,14-16,Intermediate,82,2,Yes,4
+S235,AI Field Work,8-10,Beginner,28,1,Yes,3
+S236,Coding,11-13,Beginner,50,2,Yes,4
+S237,Drone,14-16,Intermediate,80,2,Yes,5
+S238,AI Art,8-10,Beginner,42,1,Yes,4
+S239,Media,11-13,Intermediate,68,1,Yes,5
+S240,AI Field Work,14-16,Advanced,102,3,Yes,4
+S241,Coding,8-10,Intermediate,58,2,Yes,5
+S242,Drone,11-13,Advanced,90,3,Yes,4
+S243,AI Art,14-16,Intermediate,78,1,Yes,5
+S244,Media,8-10,Beginner,30,2,Yes,3
+S245,AI Field Work,11-13,Intermediate,75,1,Yes,5
+S246,Coding,14-16,Advanced,120,5,Yes,5
+S247,Drone,8-10,Beginner,40,3,No,2
+S248,AI Art,11-13,Intermediate,70,1,Yes,5
+S249,Media,14-16,Intermediate,85,2,Yes,4
+S250,AI Field Work,8-10,Beginner,32,2,Yes,3
+S251,Coding,11-13,Intermediate,78,2,Yes,5
+S252,Drone,14-16,Advanced,98,4,Yes,4
+S253,AI Art,8-10,Beginner,38,1,Yes,4
+S254,Media,11-13,Beginner,48,1,Yes,4
+S255,AI Field Work,14-16,Intermediate,88,2,Yes,5
+S256,Coding,8-10,Beginner,42,2,Yes,3
+S257,Drone,11-13,Intermediate,68,1,Yes,5
+S258,AI Art,14-16,Advanced,108,4,Yes,4
+S259,Media,8-10,Intermediate,50,2,Yes,4
+S260,AI Field Work,11-13,Advanced,92,4,No,3
+S261,Coding,14-16,Intermediate,82,2,Yes,5
+S262,Drone,8-10,Intermediate,60,3,Yes,4
+S263,AI Art,11-13,Intermediate,72,1,Yes,5
+S264,Media,14-16,Intermediate,80,1,Yes,4
+S265,AI Field Work,8-10,Beginner,30,1,Yes,3
+S266,Coding,11-13,Intermediate,75,2,Yes,5
+S267,Drone,14-16,Intermediate,85,2,Yes,5
+S268,AI Art,8-10,Beginner,40,2,Yes,4
+S269,Media,11-13,Intermediate,65,1,Yes,5
+S270,AI Field Work,14-16,Advanced,105,3,Yes,4
+S271,Coding,8-10,Beginner,38,3,No,3
+S272,Drone,11-13,Intermediate,70,1,Yes,5
+S273,AI Art,14-16,Advanced,100,4,Yes,4
+S274,Media,8-10,Beginner,32,2,Yes,3
+S275,AI Field Work,11-13,Intermediate,72,1,Yes,5
+S276,Coding,14-16,Advanced,110,5,Yes,5
+S277,Drone,8-10,Beginner,36,2,Yes,3
+S278,AI Art,11-13,Intermediate,68,1,Yes,5
+S279,Media,14-16,Intermediate,78,2,Yes,4
+S280,AI Field Work,8-10,Intermediate,55,2,Yes,4
+S281,Coding,11-13,Beginner,52,2,Yes,4
+S282,Drone,14-16,Intermediate,88,2,Yes,5
+S283,AI Art,8-10,Beginner,38,1,Yes,4
+S284,Media,11-13,Intermediate,70,1,Yes,5
+S285,AI Field Work,14-16,Advanced,98,4,Yes,4
+S286,Coding,8-10,Intermediate,58,2,Yes,5
+S287,Drone,11-13,Advanced,86,3,Yes,4
+S288,AI Art,14-16,Intermediate,80,1,Yes,5
+S289,Media,8-10,Beginner,30,2,No,2
+S290,AI Field Work,11-13,Intermediate,72,1,Yes,5
+S291,Coding,14-16,Advanced,115,5,Yes,5
+S292,Drone,8-10,Beginner,40,3,Yes,3
+S293,AI Art,11-13,Intermediate,70,1,Yes,5
+S294,Media,14-16,Intermediate,82,2,Yes,4
+S295,AI Field Work,8-10,Beginner,28,1,Yes,3
+S296,Coding,11-13,Intermediate,78,2,Yes,5
+S297,Drone,14-16,Advanced,102,4,Yes,4
+S298,AI Art,8-10,Beginner,42,2,Yes,4
+S299,Media,11-13,Beginner,50,1,Yes,4
+S300,AI Field Work,14-16,Intermediate,90,2,Yes,5
