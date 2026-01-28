@@ -186,7 +186,7 @@ h1 {{
 
 @st.cache_data
 def load_and_process_data(filepath):
-    df = pd.read_csv('/Users/dhruvsurti/Desktop/nv-dashboard/nv_studio_synthetic_data.csv')
+    df = pd.read_csv('nv_studio_synthetic_data.csv')
 
     df['completed_binary'] = (df['completed'] == 'Yes').astype(int)
     df['efficiency'] = df['engagement_score'] / df['session_duration_min']
